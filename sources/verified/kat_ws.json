@@ -4,20 +4,17 @@
   "id": "kat_ws",
   "kind": "html",
   "mirrors": [
-    "https://kickass.ws",
+    "https://kickasst.net",
     "https://kickasstorrents.bz",
     "https://kkickass.com",
     "https://kkat.net",
-    "https://kick4ss.com",
-    "https://kickasst.net",
     "https://kickasstorrents.id",
-    "https://thekat.cc",
-    "https://kattracker.com"
+    "https://thekat.cc"
   ],
   "origin": {
     "jackett_id": "kickasstorrents-ws",
     "kind": "jackett",
-    "last_verified": "2026-08-27T15:18:14Z"
+    "last_verified": "2026-12-26T11:02:39Z"
   },
   "pages": 1,
   "request": {
